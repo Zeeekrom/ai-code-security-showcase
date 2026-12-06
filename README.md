@@ -2,19 +2,22 @@
 
 [![English](https://img.shields.io/badge/English-1B5E20?style=flat-square)](README.md) [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-9e9e9e?style=flat-square)](README.zh-CN.md)
 
-**Measuring security vulnerabilities, hallucinated packages and abuse paths in AI-generated code**
+**Studying how uniform AI-generated code styles and project architectures create batch exploit risks, alongside Anti-Profiling defenses**
 
 ## The idea
 
-AI coding tools make shipping a working prototype fast, yet the generated code often repeats predictable security mistakes: unsafe defaults, missing authorisation boundaries, hallucinated dependency names (slopsquatting) and unguarded LLM cost or prompt-injection paths.
+Coding agents make shipping prototypes fast, yet they introduce two tightly linked security problems:
 
-This lab evaluates those risks in an isolated Docker sandbox across three dimensions:
+1. **Code-style & architectural convergence:** across unrelated repositories, AI agents repeatedly produce near-identical web scaffolds, API layouts and coding idioms. When many projects share predictable structures and default weaknesses (missing authorisation checks, hallucinated package names / slopsquatting, unguarded log pipelines and runaway API spend), attackers can also use AI to infer architectures and exploit those recurring patterns at scale.
+2. **Anti-Profiling defenses (merged from the earlier AntiProfiling work):** beyond code-level footprints, AI lowers the cost of stitching fragments across public repos, dependency habits and profiles to map an owner's stack and attack surface. This track pairs structural code hardening with untrusted-input isolation, exposure audits and provenance markers (canary/decoy checks).
 
-1. **First-pass vs security-guided code:** compare raw AI-generated backend/frontend prototypes against multi-round security-hardened outputs on common vulnerability classes.
-2. **Dependency & supply-chain checks:** verify whether suggested package names actually exist and flag suspicious packages before installation.
-3. **Abuse & resilience checks:** test prompt-injection boundaries in log/telemetry pipelines and rate/budget limits against runaway spending.
+This lab investigates those risks in an isolated Docker sandbox across three checks:
 
-Findings feed directly back into P-series hardening checklists and automated pre-release checks in [T3](https://github.com/Zeeekrom/ai-verification-evaluation-showcase).
+1. **Architectural convergence & first-pass vs hardened code:** measure how raw AI-generated web/backend scaffolds compare against diversified, security-guided passes on predictable flaws and vulnerability classes.
+2. **Anti-profiling & supply-chain isolation:** audit public-surface inference risks, verify prompt-injection isolation for untrusted external repos/logs, and catch hallucinated package names before install.
+3. **Abuse & budget guardrails:** test Denial-of-Wallet rate limits, concurrency caps and telemetry sanitisation.
+
+Findings feed directly back into P-series hardening checklists and automated verification rules in [T3](https://github.com/Zeeekrom/ai-verification-evaluation-showcase).
 
 ## Status
 
