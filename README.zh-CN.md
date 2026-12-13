@@ -26,7 +26,7 @@ AI 编程智能体让做出可运行原型变得很快，但也带来两个关�
 
 ## 状态
 
-进行中——已完成 2026 年 12 月 7 日首轮基准对照与 Docker 沙盒验证（本仓库不公开源码、提示词配方与具体利用载荷）。下一步：对比更多模型，并把结果并入 [T3](https://github.com/Zeeekrom/ai-verification-evaluation-showcase/blob/main/README.zh-CN.md)。属于 T 系列：[T0 · 技术实验室](https://github.com/Zeeekrom/t0-tech-lab/blob/main/README.zh-CN.md)。
+进行中——已完成 2026 年 12 月 7 日首轮基准对照与 Docker 沙盒验证（本仓库不公开源码、提示词配方与具体利用载荷）。属于 T 系列：[T0 · 技术实验室](https://github.com/Zeeekrom/t0-tech-lab/blob/main/README.zh-CN.md)。
 
 方法细节和逐样本结果可约看；你要是碰到过同样的问题，也很想听听你当时卡在哪：[领英私信我](https://www.linkedin.com/in/evan-h-165976301/)，或发邮件到 [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com)。
 

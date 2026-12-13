@@ -26,7 +26,7 @@ First baseline comparison completed offline in an isolated Docker sandbox using 
 
 ## Status
 
-Active — Round 1 baseline completed on 7 December 2026 (no source code, private prompts or exploit payloads are published here). Next: compare more models and feed the results into [T3](https://github.com/Zeeekrom/ai-verification-evaluation-showcase). Part of the T series: [T0 · Technology Lab](https://github.com/Zeeekrom/t0-tech-lab).
+Active — Round 1 baseline completed on 7 December 2026 (no source code, private prompts or exploit payloads are published here). Part of the T series: [T0 · Technology Lab](https://github.com/Zeeekrom/t0-tech-lab).
 
 Method details and per-sample results are available on request, and if you have run into the same problem, I would like to hear where you got stuck: [message me on LinkedIn](https://www.linkedin.com/in/evan-h-165976301/) or email [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com).
 
