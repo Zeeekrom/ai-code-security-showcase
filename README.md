@@ -24,12 +24,23 @@ First baseline comparison completed offline in an isolated Docker sandbox using 
 - **Cross-ecosystem dependency leakage (Slopsquatting vector):** in `2/27` samples the model put Python package names into a JavaScript `package.json` (`7` unverified entries).
 - **Anti-Profiling vs. small-model reliability trade-off:** Anti-Profiling exposures dropped **75.0%** (`12 → 3`), but pushing a 7B model away from memorized templates lowered the first-attempt startup rate (`10/21 → 4/21`).
 
+## Side study: which model wrote this? (Kaggle "Name That LLM", December 2026)
+
+A time-boxed side study, not a medal attempt. Given a short answer of about 100 words, name which of 18 chat models wrote it; scored by balanced accuracy. It is the text-side version of this lab's question: when different AI models converge on the same style, can you still tell them apart?
+
+- **Vendor fingerprints are uneven:** with a plain text classifier, Google's models were placed at the right vendor 94% of the time, but 44% of GLM answers were taken for Claude, and 45% of Qwen and 37% of Kimi answers for GPT. Several vendors write alike, the same convergence this lab measures in code.
+- **Style features help, and so does subtracting the question:** about 180 writing-style features lifted cross-validated balanced accuracy from `0.315` to `0.359`; grouping answers by topic (no labels needed) and subtracting what the question itself contributes reached about `0.41` on held-out questions.
+- **The honest number is lower:** in the hidden test set each question has only a few answers, and the question-subtraction step stops helping. Simulating about 2 answers per question gives about `0.345`, so the first leaderboard submission is expected at `0.34–0.37`. This prediction was written down before submitting; the actual score will be added here.
+- **Where the top entries differ:** the public leaderboard top is `0.842` and the best public notebooks score about `0.73`. Reading one in full, its strongest signal is letting an open-weight model score the text itself (likelihood), plus fine-tuned large-model classifiers and a few hard typographic rules. Closed models can only be recognised by their style; open-weight models can also be recognised by their own probabilities. Code fingerprints split the same way.
+
+No code or notebook is published here: while the competition runs, its rules only allow sharing code on Kaggle. A fuller write-up and the notebook will follow after the competition closes on 14 January 2027.
+
 ## Status
 
 Active — Round 1 baseline completed on 7 December 2026 (no source code, private prompts or exploit payloads are published here). Next: compare more models and feed the results into [T3](https://github.com/Zeeekrom/ai-verification-evaluation-showcase). Part of the T series: [T0 · Technology Lab](https://github.com/Zeeekrom/t0-tech-lab).
 
 Method details and per-sample results are available on request, and if you have run into the same problem, I would like to hear where you got stuck: [message me on LinkedIn](https://www.linkedin.com/in/evan-h-165976301/) or email [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com).
 
-Last updated 13 December 2026. An independent personal study, not affiliated with or endorsed by any vendor named here.
+Last updated 14 December 2026. An independent personal study, not affiliated with or endorsed by any vendor named here.
 
 © 2026 AI Code Security Lab. All rights reserved; see [LICENSE](LICENSE). Without written permission, nothing in this repository may be copied, republished or adapted. It may not be scraped, bulk-downloaded or used to train or evaluate AI models. Sharing links is welcome. The terms were drafted with AI assistance and have not been reviewed by a lawyer.
