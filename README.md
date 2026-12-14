@@ -4,7 +4,10 @@
 
 **Studying how uniform AI-generated code styles and project architectures create batch exploit risks, alongside Anti-Profiling defenses**
 
-> **Reading room (invite only):** fuller design notes, diagrams, data and selected code excerpts. [Sign in with your email →](https://invite.evanh.dev/t1-1/) · [No invite yet? Request access](https://invite.evanh.dev/request/)
+> [!IMPORTANT]
+> **Invite-only reading room: the full write-up of this project.** Design notes, diagrams, data and selected code that this page leaves out. First time here? Request access first: sign-in codes go only to approved emails.
+>
+> [![Request access](https://img.shields.io/badge/Request%20access-f0b44c?style=for-the-badge)](https://invite.evanh.dev/request/) [![Already approved? Sign in →](https://img.shields.io/badge/Already%20approved%3F%20Sign%20in%20%E2%86%92-2d5aa0?style=for-the-badge)](https://invite.evanh.dev/t1-1/)
 
 ## The idea
 
