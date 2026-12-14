@@ -4,6 +4,8 @@
 
 **Studying how uniform AI-generated code styles and project architectures create batch exploit risks, alongside Anti-Profiling defenses**
 
+> **Reading room (invite only):** fuller design notes, diagrams, data and selected code excerpts. [Sign in with your email →](https://invite.evanh.dev/t1-1/) · [No invite yet? Request access](https://invite.evanh.dev/request/)
+
 ## The idea
 
 Coding agents make shipping prototypes fast, yet they introduce two tightly linked security problems:
