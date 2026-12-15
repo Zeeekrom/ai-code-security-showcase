@@ -26,7 +26,7 @@ First baseline comparison completed offline in an isolated Docker sandbox using 
 
 - **Architectural convergence is measurable — and reducible:** first-pass outputs averaged `0.634` AST structural similarity and `0.697` token overlap; a guided pass reduced these by **54.1%** (`0.634 → 0.291`) and **39.1%** (`0.697 → 0.425`).
 - **Prompting alone still leaks ~33% of security flaws:** static findings fell by **75.0%** (`36 → 9`) and in-container `bandit` alerts by **54.5%** (`11 → 5`), yet one-third of samples still had flaws, so deterministic static and container gates are mandatory.
-- **Cross-ecosystem dependency leakage (Slopsquatting vector):** in `2/27` samples the model put Python package names into a JavaScript `package.json` (`7` unverified entries).
+- **Cross-ecosystem dependency leakage (Slopsquatting vector):** in `2/27` samples the model put Python package names into a JavaScript `package.json`. Of the `7` unverified entries, `5` were Python package names and `2` were a real npm package that was not on the allow-list.
 - **Anti-Profiling vs. small-model reliability trade-off:** Anti-Profiling exposures dropped **75.0%** (`12 → 3`), but pushing a 7B model away from memorized templates lowered the first-attempt startup rate (`10/21 → 4/21`).
 
 ## Side study: which model wrote this? (Kaggle competition, December 2026)
@@ -46,6 +46,6 @@ Active — Round 1 baseline completed on 7 December 2026 (no source code, privat
 
 Method details and per-sample results are available on request, and if you have run into the same problem, I would like to hear where you got stuck: [message me on LinkedIn](https://www.linkedin.com/in/evan-h-165976301/) or email [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com).
 
-Last updated 14 December 2026. An independent personal study, not affiliated with or endorsed by any vendor named here.
+Last updated 15 December 2026. An independent personal study, not affiliated with or endorsed by any vendor named here.
 
 © 2026 AI Code Security Lab. All rights reserved; see [LICENSE](LICENSE). Without written permission, nothing in this repository may be copied, republished or adapted. It may not be scraped, bulk-downloaded or used to train or evaluate AI models. Sharing links is welcome. The terms were drafted with AI assistance and have not been reviewed by a lawyer.
