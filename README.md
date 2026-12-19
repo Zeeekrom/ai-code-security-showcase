@@ -2,7 +2,17 @@
 
 [![English](https://img.shields.io/badge/English-1B5E20?style=flat-square)](README.md) [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-9e9e9e?style=flat-square)](README.zh-CN.md)
 
-**Studying how uniform AI-generated code styles and project architectures create batch exploit risks, alongside Anti-Profiling defenses**
+**Studying how uniform AI-generated code styles and project architectures create batch exploit risks, alongside Anti-Profiling defenses**. **Research**: round 1 done in an offline sandbox with one small local model; not a product.
+
+| | |
+|---|---|
+| **Problem** | Ask AI for the same kind of program and it tends to write the same structure with the same default weaknesses. If thousands of projects share them, an attacker can also use AI to hunt the same hole in bulk. |
+| **What I built** | An offline test bench: AI writes the same 9 small jobs many times (54 samples, a local 7B coding model, two ways of prompting), and every sample is checked for how alike the code is, which security flaws it has and which unverified packages it names. It builds on two open-source security benchmarks (BaxBench and Meta's PurpleLlama, both MIT); I added the sameness measure, a re-check inside a container, and my own rules. |
+| **Key choice** | Everything runs in a container with no network, on a local model and made-up samples, never against a live service. Flaws are caught by automatic static and container checks, not by asking the model to be careful, because prompting alone still left flaws. |
+| **Results** | Round 1, 54 samples: asking for a different structure plus security rules cut the similarity between samples of one task from 0.634 to 0.291 and static findings from 36 to 9, yet 9 of 27 samples still had a flaw. A side study on Kaggle (which model wrote this text?) scored 0.343 on the public leaderboard, against 0.322 for the official starter notebook. |
+| **My part, AI's part** | AI coding agents wrote the code (Antigravity for round 1, Claude Code for the Kaggle side study). I set the spec and the rules, decided how each result is checked, and accepted or rejected every change. Here, the checks are fixed rules and a re-run in a container, not the model's own opinion. |
+| **What went wrong, and limits** | In the Kaggle side study my local score of about 0.41 was too high, because the real test has only a few answers per question. Simulating that gave about 0.345, and I wrote down 0.34–0.37 before submitting. Limits: round 1 tested one small local model on 9 tasks; a second model has not been run. |
+| **Tools** | Python · Docker · Ollama (qwen2.5-coder:7b) · bandit · Kaggle |
 
 > [!IMPORTANT]
 > **Invite-only reading room: the full write-up of this project.** Design notes, diagrams, data and selected code that this page leaves out. First time here? Request access first: sign-in codes go only to approved emails.
