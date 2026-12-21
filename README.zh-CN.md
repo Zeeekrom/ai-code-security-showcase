@@ -14,7 +14,10 @@
 | **出过的问题和局限** | Kaggle 支线里，我本地算出的分数约 0.41，偏高了，因为真实测试集每道题只有几段回答；模拟这种情况得到约 0.345，我在提交前就写下了 0.34–0.37。第 1 轮里，我自己的规则只认关键词，放过了 6 份其实有漏洞的样本，重读代码才发现。局限：第 1 轮只在 9 个任务上测了一个本地小模型，第二个模型还没跑。 |
 | **用了什么** | Python · Docker · Ollama（qwen2.5-coder:7b）· bandit · Kaggle |
 
-> 这个项目更完整的介绍（设计说明、结构图、数据和关键代码）随求职材料附上，也可以[找我要](https://invite.evanh.dev/zh/request/)。
+> [!IMPORTANT]
+> **想看完整的项目材料？** 设计说明、结构图、数据和关键代码都在里面。如果你有我的简历，点简历里的“Project notes”就能直接查看；也可以留个邮箱，我给你开通。
+>
+> [![找我要项目材料](https://img.shields.io/badge/%E6%89%BE%E6%88%91%E8%A6%81%E9%A1%B9%E7%9B%AE%E6%9D%90%E6%96%99-f0b44c?style=for-the-badge)](https://invite.evanh.dev/zh/request/) [![已经开通？登录 →](https://img.shields.io/badge/%E5%B7%B2%E7%BB%8F%E5%BC%80%E9%80%9A%EF%BC%9F%E7%99%BB%E5%BD%95%20%E2%86%92-2d5aa0?style=for-the-badge)](https://invite.evanh.dev/zh/t1-1/)
 
 ## 想法
 
