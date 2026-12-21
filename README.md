@@ -14,10 +14,7 @@
 | **What went wrong, and limits** | In the Kaggle side study my local score of about 0.41 was too high, because the real test has only a few answers per question. Simulating that gave about 0.345, and I wrote down 0.34–0.37 before submitting. In round 1 my own rules only looked for keywords, so they passed 6 samples that do have a flaw; a second read of the code found them. Limits: round 1 tested one small local model on 9 tasks; a second model has not been run. |
 | **Tools** | Python · Docker · Ollama (qwen2.5-coder:7b) · bandit · Kaggle |
 
-> [!IMPORTANT]
-> **Invite-only reading room: the full write-up of this project.** Design notes, diagrams, data and selected code that this page leaves out. First time here? Request access first: sign-in codes go only to approved emails.
->
-> [![Request access](https://img.shields.io/badge/Request%20access-f0b44c?style=for-the-badge)](https://invite.evanh.dev/request/) [![Already approved? Sign in →](https://img.shields.io/badge/Already%20approved%3F%20Sign%20in%20%E2%86%92-2d5aa0?style=for-the-badge)](https://invite.evanh.dev/t1-1/)
+> A fuller write-up of this project (design notes, diagrams, data and selected code) comes with my job applications, or [ask me for it](https://invite.evanh.dev/request/).
 
 ## The idea
 
